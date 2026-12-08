@@ -1,0 +1,22 @@
+{
+  "chapters": [
+    {
+      "id": "overview",
+      "title": "系统总览",
+      "max_seconds": 45,
+      "scenes": [
+        {"id":"overview-home","shot":"home","narration":"从系统首页查看当前项目，以及已导入的资料。","focus":"项目与资料入口"},
+        {"id":"overview-open","shot":"open-item","narration":"打开一项真实记录，展示原始资料和当前处理状态。","focus":"实际记录与状态"}
+      ]
+    },
+    {
+      "id": "workflow",
+      "title": "实际操作与结果",
+      "max_seconds": 60,
+      "scenes": [
+        {"id":"workflow-submit","shot":"submit","narration":"核对本次处理设置，提交实际任务。等待完成后查看结果。","focus":"设置、提交与真实结果"},
+        {"id":"workflow-review","shot":"review","narration":"复核当前结果，再按实际提供的入口导出文件，保留记录与版本信息。","focus":"复核与导出"}
+      ]
+    }
+  ]
+}

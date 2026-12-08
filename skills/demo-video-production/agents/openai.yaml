@@ -1,0 +1,4 @@
+interface:
+  display_name: "系统演示与产品宣传视频"
+  short_description: "用真实流程和结果制作演示或宣传视频，支持整稿配音、逐帧合成与播放验收"
+  default_prompt: "使用 $demo-video-production 为当前项目制作 1080P 产品宣传片，展示关键处理过程，把旁白、字幕和成片一起交付。"

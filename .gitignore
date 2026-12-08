@@ -1,0 +1,35 @@
+# 本地设置与凭据
+.env
+.env.*
+!.env.example
+*.local.json
+storage-state*.json
+cookies*.json
+
+# 系统、编辑器与依赖
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+node_modules/
+
+# 项目产物、模型和缓存
+demo_output*/
+render_output/
+.playwright/
+*.log
+*.mp4
+*.mov
+*.webm
+*.wav
+*.m4a
+*.mp3
+*.onnx
+*.safetensors

@@ -1,0 +1,19 @@
+{
+  "project_title": "示例系统演示",
+  "output_dir": "demo_output",
+  "storyboard": "storyboard.json",
+  "video": {"width": 1920, "height": 1080, "fps": 30},
+  "tts": {
+    "provider": "qwen-http",
+    "base_url": "http://127.0.0.1:8000",
+    "voice": null,
+    "language": "Chinese",
+    "style": "用平稳、清晰的普通话做技术解说。语速适中，陈述句自然收尾，整段保持同一种讲述方式。",
+    "model_tag": "local-customvoice-v1",
+    "api_key_env": "TTS_API_KEY",
+    "request_timeout_seconds": 600,
+    "busy_timeout_seconds": 180,
+    "busy_retry_seconds": 5,
+    "sampling": {"seed": 42}
+  }
+}
