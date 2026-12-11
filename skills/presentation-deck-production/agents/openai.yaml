@@ -1,0 +1,4 @@
+interface:
+  display_name: "汇报 PPT 双模式精修制作"
+  short_description: "支持沉稳蓝阶与现代精修双流程，复用官方模板、嵌入原生视频并完成逐页视觉验收"
+  default_prompt: "使用 $presentation-deck-production 基于官方模板制作或优化汇报 PPT，选择沉稳蓝阶或现代精修模式，同步输出演讲稿并完成逐页预览校验。"
